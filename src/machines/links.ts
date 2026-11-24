@@ -613,4 +613,19 @@ export const LINKS: Record<string, MachineLinks> = {
       output: wiki('Transformer_(deep_learning_architecture)', 'Transformer architecture'),
     },
   },
+  dspark: {
+    main: [
+      arxiv('2607.05147', 'DeepSeek-AI (2026): DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation'),
+      web('https://github.com/deepseek-ai/DeepSpec', 'DeepSpec: DeepSeek’s speculative decoding code (DSpark, DFlash, Eagle3)'),
+      arxiv('2211.17192', 'Leviathan et al. (2022): Fast Inference from Transformers via Speculative Decoding'),
+    ],
+    parts: {
+      prompt: wiki('Large_language_model', 'Large language model'),
+      drafter: arxiv('2211.17192', 'Speculative decoding: draft with a small model'),
+      head: wiki('Markov_chain'),
+      confidence: wiki('Calibration_(statistics)', 'Calibration of probabilities'),
+      target: arxiv('2302.01318', 'Chen et al. (2023): Speculative sampling keeps the big model’s distribution'),
+      output: web('https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-DSpark', 'DeepSeek-V4-Pro-DSpark on Hugging Face'),
+    },
+  },
 }

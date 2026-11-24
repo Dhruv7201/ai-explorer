@@ -42,6 +42,7 @@ import { boostingMachine } from './boosting'
 import { overfittingMachine } from './overfitting'
 import { quantizationMachine } from './quantization'
 import { kvCacheMachine } from './kvcache'
+import { dsparkMachine } from './dspark'
 
 export const ERAS: { id: Era; name: string; upcoming: { year: number; name: string }[] }[] = [
   { id: 'classic', name: 'Classic AI', upcoming: [] },
@@ -95,6 +96,7 @@ export const MACHINES: Machine[] = [
   overfittingMachine,
   quantizationMachine,
   kvCacheMachine,
+  dsparkMachine,
 ].sort((a, b) => ERAS.findIndex((e) => e.id === a.era) - ERAS.findIndex((e) => e.id === b.era) || a.year - b.year)
 
 export const findMachine = (id: string) => MACHINES.find((m) => m.id === id)
